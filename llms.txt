@@ -1,0 +1,17 @@
+# Cloud technology audit framework
+
+> A draft of a Python tool to review cloud architecture, cost and security. The modules are placeholders.
+
+A draft of a Python command line tool for reviewing cloud architecture, cost and security on AWS, Azure and GCP. The files have no extensions yet and the modules return placeholder values, so it does not run today.
+
+## Docs
+
+- [README.md](README.md)
+- [Readme File](Readme%20File)
+- [Main Execution File](Main%20Execution%20File)
+- [Configuration FIle](Configuration%20FIle)
+- [AGENTS.md](AGENTS.md): how AI agents work in this repository, and the rule that every app ships with an MCP server
+
+## MCP server
+
+None yet. It arrives with the first runnable app code, as AGENTS.md says.
